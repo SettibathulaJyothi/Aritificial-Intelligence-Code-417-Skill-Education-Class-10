@@ -25,3 +25,5 @@ https://experiments.withgoogle.com/ai/ai-duet/view/
 https://www.inklewriter.com/
 
 https://trends.google.com/trends/?geo=IN(Google%20trends)
+
+https://vr.vex.com/
