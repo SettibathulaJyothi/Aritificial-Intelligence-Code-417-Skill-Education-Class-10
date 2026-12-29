@@ -27,3 +27,6 @@ https://www.inklewriter.com/
 https://trends.google.com/trends/?geo=IN(Google%20trends)
 
 https://vr.vex.com/
+
+
+https://kumarsir34.wordpress.com/class-x-ai-417/
